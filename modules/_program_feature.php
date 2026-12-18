@@ -9,6 +9,16 @@
 $feature_background_color = get_field( 'feature_background_color' );
 $bg_color_class           = ( $feature_background_color == 'gray' ) ? ' background--purple-gray' : '';
 $feature_panel            = get_field( 'feature' );
+
+/*
+ * ACF returns false when the relationship field is empty. Every get_field() call
+ * below reads $feature_panel->ID, so bail out first — otherwise each one raises
+ * "Attempt to read property 'ID' on false" (PHP 8) on every render.
+ */
+if ( ! $feature_panel ) {
+    return;
+}
+
 $subheading               = get_field( 'subheading', $feature_panel->ID );
 $subheading_link          = get_field( 'subheading_link', $feature_panel->ID );
 $feature_image            = get_field( 'image', $feature_panel->ID );
