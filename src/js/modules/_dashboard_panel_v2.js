@@ -23,3 +23,4 @@ flkty.on( 'change', function( index ) {
 	flkty.on('change', updateCards);
 	updateCards(flkty.selectedIndex);
 });
+

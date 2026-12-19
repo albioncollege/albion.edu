@@ -8,6 +8,7 @@
 
 ?>
 
+<!--
 <header id="main-nav" class="header">
     <div class="header__topbar header__topbar--sticky">
         <?php if( have_rows('action_buttons', 'options') ): ?>
@@ -86,7 +87,6 @@
     </div>
     
     <div class="header__container">
-        <!-- REGION: Header Nav -->
         <div class="header__wrap">
             <div class="header__left">
                 <button class="header__toggle--search toggle-search" aria-controls="main-search"
@@ -223,6 +223,29 @@
                 </div>
             </div>
         </div>
-        <!-- /REGION: Header Nav -->
+    </div>
+</header>
+-->
+<header>
+    <div class="eyebrow">
+        <nav class="nav">
+            <?php wp_nav_menu( array( 'theme_location' => 'eyebrow' ) ); ?>
+        </nav>
+        <div class="search">
+            <form role="search" method="get" id="searchform" class="searchform" action="/" _lpchecked="1">
+                <input type="text" name="s" id="s" placeholder="Search">
+                <input type="submit" id="searchsubmit" value="Search" class="btn-arrow">
+            </form>
+        </div>
+    </div>
+    <div class="main">
+        <div class="logo">
+            <a href="<?php echo esc_url( home_url() ); ?>">
+                <?php echo svgstore('logo', 'Albion College', 'header__logo--default'); ?>
+            </a>
+        </div>
+        <nav class="nav">
+            <?php main_menu(); ?>
+        </nav>
     </div>
 </header>

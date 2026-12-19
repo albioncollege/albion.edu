@@ -7,6 +7,7 @@ include( 'library/modules.php' );
 include( 'library/breadcrumbs.php' );
 include( 'library/today.php' );
 include( 'library/search.php' );
+include( 'library/menu.php' );
 
 // theme settings
 function theme_settings() {
@@ -22,6 +23,9 @@ function theme_settings() {
 		'footer'        => 'Footer',
 		'action_footer' => 'Action Footer',
 		'legal_footer'  => 'Legal Footer',
+
+		// new menu format 2026
+		'eyebrow'		=> 'Header Eyebrow'
 	]);
 	add_image_size('1:1-200', 200, 200, true);
 	add_image_size('explore-more', 146, 100, true);
