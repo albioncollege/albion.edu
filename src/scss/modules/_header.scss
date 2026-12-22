@@ -1030,6 +1030,7 @@ header {
             text-align: center;
             font-size: 1em;
             white-space: nowrap;
+            background-image: none !important;
             &:hover {
               opacity: .7;
               border: none;
@@ -1052,11 +1053,12 @@ header {
           }
           .submenu {
             display: none;
+            background: $purple;
+            color: white;
             // box-shadow: 0 10px 10px rgba( black, .05 );
             @include mq( $lg ) {
-              background: white;
               position: absolute;
-              top: 100px;
+              top: 155px;
               left: 0;
               right: 0;
               z-index: 1001;
@@ -1082,6 +1084,7 @@ header {
                   line-height: 1.4em;
                   border-bottom: 1px solid transparent;
                   font-size: 1.1em;
+                  color: white;
                   @include mq( $lg ) {
                     display: inline-block;
                     &:hover {
@@ -1106,7 +1109,7 @@ header {
               .submenu {
                 display: flex;
                 position: absolute;
-                top: 100px;
+                top: 155px;
               }
             }
           }

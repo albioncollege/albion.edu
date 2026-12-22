@@ -11,7 +11,7 @@ function main_menu() {
     if ( !empty( $menu ) ) {
 
         // open the main nav
-        print '<ul>';
+        print '<ul class="header-menu">';
 
         // loop through the menu items
         foreach ( $menu as $menu_item ) {
