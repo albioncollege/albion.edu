@@ -650,6 +650,52 @@
                     "acfe_flexible_modal_edit_size": false,
                     "acfe_flexible_category": false
                 },
+                "layout_6b2abf8e61baf": {
+                    "key": "layout_6b2abf8e61baf",
+                    "name": "slideshow",
+                    "label": "Slideshow",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_6b2abfa861bb2",
+                            "label": "Module - Slideshow",
+                            "name": "module-slideshow",
+                            "aria-label": "",
+                            "type": "clone",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "relevanssi_exclude": 0,
+                            "clone": [
+                                "group_5fe4a35895bce"
+                            ],
+                            "display": "seamless",
+                            "layout": "block",
+                            "prefix_label": 0,
+                            "prefix_name": 0,
+                            "acfe_seamless_style": 0,
+                            "acfe_clone_modal": 0,
+                            "acfe_clone_modal_close": 0,
+                            "acfe_clone_modal_button": "",
+                            "acfe_clone_modal_size": "large"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false,
+                    "acfe_flexible_category": false
+                },
                 "layout_698657a29ae20": {
                     "key": "layout_698657a29ae20",
                     "name": "showcase",
@@ -1271,6 +1317,7 @@
                                 "fursca": "FURSCA",
                                 "fye-sub": "FYE - Sub",
                                 "gerstacker-sub": "Gerstacker - Sub",
+                                "header-eyebrow": "Header Eyebrow",
                                 "held-sub": "Held - Sub",
                                 "history-dept-sub": "History Dept - Sub",
                                 "honors-sub": "Honors - Sub",
@@ -1418,12 +1465,12 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "allow_ai_access": false,
+    "enable_acf_abilities": 1,
     "ai_description": "",
     "acfe": {
         "autosync": [
             "json"
         ]
     },
-    "modified": 1793123360
+    "modified": 1797963746
 }
