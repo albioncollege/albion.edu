@@ -7,7 +7,7 @@ include( 'library/modules.php' );
 include( 'library/breadcrumbs.php' );
 include( 'library/today.php' );
 include( 'library/search.php' );
-include( 'library/rest-api.php' );
+include( 'library/security.php' );
 
 // theme settings
 function theme_settings() {
